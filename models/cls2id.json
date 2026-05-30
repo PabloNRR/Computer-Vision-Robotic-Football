@@ -1,0 +1,7 @@
+{
+  "ball": 0,
+  "centerspot": 1,
+  "goalpost": 2,
+  "goalspot": 3,
+  "robot": 4
+}

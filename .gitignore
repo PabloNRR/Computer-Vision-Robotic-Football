@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+spqr_dataset/
+*.pt
+*.pth
+*.ckpt
